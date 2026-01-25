@@ -1,0 +1,390 @@
+TVN 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=36162&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvn7hd.png" group-title="PL - POLSKA",(PL) TVN 7 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42941&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvphd.png" group-title="PL - POLSKA",(PL) TVP 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42933&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvp1hd.png" group-title="PL - POLSKA",(PL) TVP 1 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42936&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvp2hd.png" group-title="PL - POLSKA",(PL) TVP 2 HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42935&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvphd.png" group-title="PL - POLSKA",(PL) TVP 3
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42934&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/hbohd.png" group-title="PL - CINEMA",(PL) HBO 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42990&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/hbo2lamhd.png" group-title="PL - CINEMA",(PL) HBO 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42992&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/hbo3hd.png" group-title="PL - CINEMA",(PL) HBO 3 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42991&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/filmboxpremium.png" group-title="PL - CINEMA",(PL) FilmBox Premium 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42995&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/filmboxextrahd.png" group-title="PL - CINEMA",(PL) Filmbox Extra 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42997&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/filmboxarthouse.png" group-title="PL - CINEMA",(PL) Filmbox Arthouse
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42998&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/filmboxaction.png" group-title="PL - CINEMA",(PL) Filmbox Action
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42999&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/filmboxfamily.png" group-title="PL - CINEMA",(PL) Filmbox Family
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42996&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/13ulicahd.png" group-title="PL - CINEMA",(PL) 13 Ulica 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43054&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/alekinoplus.png" group-title="PL - CINEMA",(PL) Ale Kino 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43048&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/amcushd.png" group-title="PL - CINEMA",(PL) AMC Polska
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43047&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/atmrozrywka.png" group-title="PL - MUSIC",(PL) ATM Rozrywka TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43044&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/axnhd.png" group-title="PL - CINEMA",(PL) AXN 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43042&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/axnblackpl.png" group-title="PL - CINEMA",(PL) AXN Black
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43043&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/axnwhitehd.png" group-title="PL - CINEMA",(PL) AXN White
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43040&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/axnspinhd.png" group-title="PL - CINEMA",(PL) AXN Spin HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43041&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Novela TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=183395&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Novela Plus
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=166411&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - CINEMA",(PL) CANAL+ FILM HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=56857&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/cbseuropa.png" group-title="PL - POLSKA",(PL) CBS Europa 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43024&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/cinemaxhd.png" group-title="PL - CINEMA",(PL) Cinemax 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43021&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/cinemax2hd.png" group-title="PL - CINEMA",(PL) Cinemax 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43022&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/comedycentral.png" group-title="PL - CINEMA",(PL) Comedy Central
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43020&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - CINEMA",(PL) Epic Drama HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51359&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/cbseuropa.png" group-title="PL - POLSKA",(PL) Power TV 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=122588&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - CINEMA",(PL) FOX HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51367&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/foxcomedy.png" group-title="PL - POLSKA",(PL) Fox Comedy HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42994&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/investigationdiscoveryushd.png" group-title="PL - POLSKA",(PL) Crime & Investigation 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42987&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/kinopolska.png" group-title="PL - CINEMA",(PL) Kino Polska 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42986&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - CINEMA",(PL) Kino TV 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51373&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/lifetimehd.png" group-title="PL - POLSKA",(PL) Lifetime 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42982&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatfilmhd.png" group-title="PL - CINEMA",(PL) Polsat Film HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42969&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsat.png" group-title="PL - POLSKA",(PL) Polsat Rodzina 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42964&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/stopklatkatv.png" group-title="PL - POLSKA",(PL) Stopklatka TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42950&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) TNT HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51399&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tv6-lichoridas.png" group-title="PL - POLSKA",(PL) TV6 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42943&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvpseriale.png" group-title="PL - POLSKA",(PL) TVP Seriale
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42927&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/boomerang.png" group-title="PL - POLSKA",(PL) Boomerang HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43036&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/davincilearning.png" group-title="PL - POLSKA",(PL) Da Vinci
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43018&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) TVP ABC
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51407&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/canalplusserialehd-lichoridas.png" group-title="PL - CINEMA",(PL) Canal Seriale 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43031&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) CANAL+ SERIALE HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51354&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/canalplusplsport.png" group-title="PL - SPORTS",(PL) Canal Sport 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43029&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/canalplusplsport2.png" group-title="PL - SPORTS",(PL) Canal Sport 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43030&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/canalplusplsport2.png" group-title="PL - SPORTS",(PL) CANAL SPORT 3 HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=56855&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/canalplusplsport2.png" group-title="PL - SPORTS",(PL) CANAL SPORT 4 HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=56854&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/eleven.png" group-title="PL - SPORTS",(PL) Eleven Sports 1 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43007&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/eleven.png" group-title="PL - SPORTS",(PL) Eleven Sports 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43006&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/eleven.png" group-title="PL - SPORTS",(PL) Eleven Sports 3 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43005&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/eleven.png" group-title="PL - SPORTS",(PL) Eleven Sports 4 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43004&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/eurosport1hd.png" group-title="PL - SPORTS",(PL) Eurosport 1 HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43003&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/eurosport2hd.png" group-title="PL - SPORTS",(PL) EuroSport 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43002&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/extremesportshd.png" group-title="PL - SPORTS",(PL) Extreme Sports 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43001&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/fightboxhd.png" group-title="PL - POLSKA",(PL) Fightbox 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43000&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Food Network HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51365&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/nsportplushd.png" group-title="PL - SPORTS",(PL) nSport 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42975&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/paramountchannel.png" group-title="PL - POLSKA",(PL) Paramount Channel 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42974&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatsport.png" group-title="PL - SPORTS",(PL) Polsat Sport 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42961&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatsportextra.png" group-title="PL - SPORTS",(PL) Polsat Sport Extra 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42962&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatsportfighthd.png" group-title="PL - SPORTS",(PL) Polsat Sport Fight 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42960&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - SPORTS",(PL) Polsat Sport News HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51390&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatsport.png" group-title="PL - SPORTS",(PL) Polsat Sport Premium 1 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42959&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatsport.png" group-title="PL - SPORTS",(PL) Polsat Sport Premium 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42958&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatsport.png" group-title="PL - SPORTS",(PL) Polsat Sport Premium PPV 4 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42956&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - SPORTS",(PL) SPORT KLUB
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51394&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvpsporthd.png" group-title="PL - SPORTS",(PL) TVP Sport 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42926&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - CINEMA",(PL) Active Family
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51345&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/adventurehd.png" group-title="PL - CINEMA",(PL) Adventure 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43049&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/animalplanethd.png" group-title="PL - POLSKA",(PL) Animal Planet HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43045&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bbcearth.png" group-title="PL - POLSKA",(PL) BBC Earth 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43038&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) BBC FIRST
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51348&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bbchd.png" group-title="PL - POLSKA",(PL) BBC HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43037&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/canalplus1hd-lichoridas.png" group-title="PL - CINEMA",(PL) Canal 1 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43035&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/canalplusfamily.png" group-title="PL - CINEMA",(PL) Canal Family 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43032&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - CINEMA",(PL) Canal+ HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51353&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/cbsreality.png" group-title="PL - POLSKA",(PL) CBS Reality 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43023&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/discoveryhd.png" group-title="PL - POLSKA",(PL) Discovery 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43016&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Discovery Historia
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51356&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/discoverylifehd.png" group-title="PL - POLSKA",(PL) Discovery Life 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43015&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/discoverysciencehd.png" group-title="PL - POLSKA",(PL) Discovery Science 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43014&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/discoveryturboxtra.png" group-title="PL - POLSKA",(PL) Discovery Turbo Xtra HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43013&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) DTX
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51357&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) E! Entertainment
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51358&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Fokus TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51364&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - SPORTS",(PL) Golf Channel HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51368&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/hgtv.png" group-title="PL - POLSKA",(PL) HGTV 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42989&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/historyhd.png" group-title="PL - POLSKA",(PL) History 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42988&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) ID TV 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51371&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/kuchniaplushd.png" group-title="PL - POLSKA",(PL) Kuchnia HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42983&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Metro HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51376&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/natgeous.png" group-title="PL - POLSKA",(PL) National Geographic 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42978&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/natgeowildhd.png" group-title="PL - POLSKA",(PL) Nat Geo Wild 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42976&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) NOWA HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51383&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/nutatvplhd.png" group-title="PL - POLSKA",(PL) Nuta TV 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43050&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Planete+ HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51385&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsat2hd.png" group-title="PL - POLSKA",(PL) Polsat 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42973&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Polsat Doku HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51387&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatviasatexplorehd.png" group-title="PL - POLSKA",(PL) Polsat Viasat Explore 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42953&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatviasathistoryhd.png" group-title="PL - POLSKA",(PL) Polsat Viasat History 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42952&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatviasatnature.png" group-title="PL - POLSKA",(PL) Polsat Viasat Nature
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42951&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Red Carpet TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51392&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Romance TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51393&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/scifi-lichoridas.png" group-title="PL - POLSKA",(PL) SciFi Universal
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43028&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/sundancetv.png" group-title="PL - POLSKA",(PL) Sundance TV 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42949&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Super Polsat 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51396&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tlchd.png" group-title="PL - POLSKA",(PL) TLC HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42948&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Travel Channel HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51402&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/ttv.png" group-title="PL - POLSKA",(PL) TTV 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42947&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvpulshd.png" group-title="PL - POLSKA",(PL) TV Puls 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42946&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvpulshd.png" group-title="PL - POLSKA",(PL) TV Puls 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42945&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) TV REPUBLIKA
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51404&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) TVN 24 Bis
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51405&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvn24hd.png" group-title="PL - POLSKA",(PL) TVN 24 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42942&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvnfabula.png" group-title="PL - POLSKA",(PL) TVN Fabuła 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42940&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvnstyle.png" group-title="PL - POLSKA",(PL) TVN Style 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42938&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvnturbohd.png" group-title="PL - POLSKA",(PL) TVN Turbo 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42937&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvphistoria.png" group-title="PL - POLSKA",(PL) TVP Historia
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42932&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvpinfo.png" group-title="PL - POLSKA",(PL) TVP Info 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42931&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvpkultura.png" group-title="PL - POLSKA",(PL) TVP Kultura
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42930&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvppolonia.png" group-title="PL - POLSKA",(PL) TVP Polonia
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42929&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvsilesia.png" group-title="PL - POLSKA",(PL) TVS
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=47241&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) wPolsce.pl
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51415&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Zoom TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51416&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - POLSKA",(PL) Warner Tv
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129229&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - POLSKA",(PL) Tele5
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129227&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - POLSKA",(PL) Wydarzenia 24
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129226&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - POLSKA",(PL) Nat Geo People 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129225&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - POLSKA",(PL) Ci Polsat 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129224&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - POLSKA",(PL) Canal Plus Domo 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129223&extension=ts
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net/portal/picon/2022-01/e6505057fe94eed2db938e09cb24c2dc.png" group-title="IT - ITALIA",(IT) QVC 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129222&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - POLSKA",(PL) Antena
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129219&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - POLSKA",(PL) History 2 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129218&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsat.png" group-title="PL - POLSKA",(PL) Polsat 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42970&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatcafehd.png" group-title="PL - POLSKA",(PL) Polsat Cafe 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42971&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsatnewshd.png" group-title="PL - POLSKA",(PL) Polsat News 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42965&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Polsat Play HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51389&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - POLSKA",(PL) Polsat News 2
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51388&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/4sevenhd.png" group-title="PL - POLSKA",(PL) TV4 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42944&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN MOTO
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188120&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN PETROL
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188119&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN CZAS NA ŚLUB
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188118&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN KRYMINALNIE
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188117&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN KULINARNE PODRÓŻE
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188116&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN KULTOWE SERIALE
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188115&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN MILIONERZY
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188114&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN MOMENTY PRAWDY
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188113&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN PORA NA SHOW
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188112&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN PRAWO I ŻYCIE
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188111&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN RAJSKA MIŁOŚĆ
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188110&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN REWOLUCJE W KUCHNI
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188109&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN SERIALE O KOBIETACH
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188108&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN SZKOŁA ŻYCIA
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188107&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN SZPITALNE HISTORIE
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188106&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN TALK SHOW
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188105&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN TELENOWELE
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188104&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN USTERKA
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188103&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN W DOMU
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188102&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN ŻYCIE JAK W BAJCE
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=188101&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/babytv.png" group-title="PL - KIDS",(PL) Baby TV [Multi-Audio]
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43039&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/disneychannel.png" group-title="PL - KIDS",(PL) Disney Channel 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43012&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/cartoonnetwork.png" group-title="PL - KIDS",(PL) Cartoon Network 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43026&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/jimjam.png" group-title="PL - KIDS",(PL) Polsat Jim Jam
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42967&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/4funtv.png" group-title="PL - KIDS",(PL) 4Fun Kids
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129215&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - KIDS",(PL) Nick JR
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51380&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/disneyjuniorhd.png" group-title="PL - KIDS",(PL) Disney JR
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43011&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/disneyxd.png" group-title="PL - KIDS",(PL) Disney XD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43010&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - KIDS",(PL) Nicktoons
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51382&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - KIDS",(PL) Nickelodeon
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51381&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/miniminiplus.png" group-title="PL - KIDS",(PL) MiniMini 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42981&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - KIDS",(PL) Teletoon 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=56858&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - KIDS",(PL) BBC CBeebies HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51347&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - MUSIC",(PL) Mtv Live 4K
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51378&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/mtv.png" group-title="PL - MUSIC",(PL) MTV Polska 4K
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42980&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/vh1.png" group-title="PL - MUSIC",(PL) MTV 00s
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42924&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - MUSIC",(PL) Polo TV 4K
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51386&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/4funtvpl.png" group-title="PL - MUSIC",(PL) 4Fun TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43051&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/4funtvpldance.png" group-title="PL - MUSIC",(PL) 4Fun Dance
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43053&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/4funtvplgoldhits.png" group-title="PL - MUSIC",(PL) 4Fun Gold Hits
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43052&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - MUSIC",(PL) Eska TV 4K
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51360&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - MUSIC",(PL) Eska Rock TV
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51362&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - MUSIC",(PL) Eska TV Extra
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51361&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/tvprozrywka.png" group-title="PL - MUSIC",(PL) TVP Rozrywka 4K
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42928&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/discopolomusic.png" group-title="PL - MUSIC",(PL) Disco Polo Music
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=43017&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/kinopolskamuzyka.png" group-title="PL - MUSIC",(PL) Kino Polska Muzyka
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42985&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/republic-of-poland.png" group-title="PL - MUSIC",(PL) Stars.TV 4K
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=51395&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/voxmusictv.png" group-title="PL - MUSIC",(PL) Vox Music 4K
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42979&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/polsat.png" group-title="PL - MUSIC",(PL) Polsat Music HD
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=42966&extension=ts
+#EXTINF:-1 tvg-logo="" group-title="PL - MUSIC",(PL) Music Box Polska
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=129214&extension=ts
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/satlogo/poland/fight_klub_pl.jpg" group-title="PL - SPORTS",(PL) Fight Klub 4K+
+http://m.devtv.biz:80/play/live.php?mac=00:1A:79:46:10:B5&stream=119657&extension=ts
