@@ -28,10 +28,20 @@ zablokowany. Klawisz F albo przycisk na pasku wlacza pelny ekran.
 | Enter, P | pauza |
 | F | pelny ekran |
 | M | wyciszenie |
-| Dotyk: lewa/prawa polowa ekranu | skrecanie |
-| Dotyk: gorny pas ekranu | gaz |
-| Przycisk DRIFT na pasku | reczny na przytrzymanie |
-| Przycisk PELNY EKRAN | to samo co F |
+| Dotyk: przyciski ◀ ▶ (lewy kciuk) | skrecanie |
+| Dotyk: GAZ (prawy kciuk) | gaz na przytrzymanie |
+| Dotyk: HAM | hamulec |
+| Dotyk: DRIFT | reczny na przytrzymanie |
+| Dotkniecie ekranu tytulowego / koncowego | start / restart |
+| Dotkniecie ekranu pauzy | wznowienie |
+| Przyciski II / DZW / FULL (gora-prawo) | pauza, wyciszenie, pelny ekran |
+
+Sterowanie dotykowe opiera sie na Pointer Events, wiec ta sama sciezka kodu
+obsluguje palec, rysik i mysz - dziala na telefonie, tablecie i na PC z
+ekranem dotykowym. `setPointerCapture` gwarantuje, ze puszczenie palca
+zawsze trafia w ten sam przycisk, nawet gdy kciuk zjedzie poza jego obszar
+(bez tego przycisk potrafil zostac wcisniety na stale). Panel dotykowy
+pokazuje sie automatycznie na ekranach dotykowych i tylko w trakcie jazdy.
 
 ---
 
@@ -50,7 +60,16 @@ przeskalowaniu bufora swiata - dzieki temu drobne efekty pozostaja ostre
 nawet gdy swiat jest mocno powiekszony.
 
 Uklad (`layout()`) przelicza sie przy starcie i przy kazdej zmianie rozmiaru
-okna.
+okna. Skala swiata (`PPU`) musi spelnic dwa warunki naraz:
+
+```
+PPU = min(BH / VIEW_V, BW / VIEW_H)     // VIEW_V = 34, VIEW_H = 25
+```
+
+czyli pionowo widac co najmniej 34 jednostki drogi przed soba, a poziomo
+miesci sie cala jezdnia razem z poboczem. Liczenie samego `BH/34` (jak bylo
+wczesniej) na wysokim ekranie telefonu dawalo jezdnie SZERSZA niz bufor i
+auto gracza wyjezdzalo poza krawedz ekranu.
 
 ### 3.2 Udawana trzecia wymiarowosc
 
@@ -122,6 +141,14 @@ pierscieniem tarczy gdy aktywny jest perk ochronny.
 - Kolizja gracza z pojazdem zadaje obrazenia proporcjonalne do roznicy
   predkosci; przy drugim trafieniu lub duzej roznicy predkosci pojazd
   zamienia sie w wrak i znika z ruchu
+- Z naprzeciwka jedzie tylko lewy skraj jezdni (`off < -roadHalf * 0.42`),
+  a gracz startuje na prawym pasie. Wczesniej oncoming byl kazdy pas na lewo
+  od osi, a gracz startowal dokladnie na osi - czyli wjezdzal czolowo w ruch
+  juz w pierwszej sekundzie
+- Kolizja jest ZDARZENIEM, nie stanem: kazdy pojazd i rekwizyt ma wlasny
+  `hitCd`, a gracz krotka nietykalnosc po zderzeniu. Bez tego ta sama
+  przeszkoda zabierala zycie w kazdej klatce, czyli okolo 60 razy na sekunde,
+  i gra konczyla sie po kilku sekundach bez widocznego powodu
 
 ### 4.4 Ofiary
 

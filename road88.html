@@ -10,89 +10,155 @@
   #wrap{position:fixed;inset:0;overflow:hidden;}
   #cv{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);image-rendering:pixelated;image-rendering:crisp-edges;background:#111;}
   #hud{position:absolute;inset:0;pointer-events:none;color:#eee;text-shadow:0 1px 2px #000, 0 0 6px rgba(0,0,0,.6);}
-  #topbar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-start;padding:8px 10px;font-size:14px;letter-spacing:1px;}
-  #score{font-size:20px;font-weight:bold;color:#ffd23f;}
-  #hiwrap{font-size:11px;opacity:.85;text-align:right;}
-  #healthwrap{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:min(46vw,260px);text-align:center;}
+  #topbar{position:absolute;top:calc(6px + env(safe-area-inset-top));left:calc(8px + env(safe-area-inset-left));
+    display:flex;font-size:14px;letter-spacing:1px;}
+  #statsL{display:flex;flex-direction:column;gap:2px;}
+  #score{font-size:22px;font-weight:bold;color:#ffd23f;font-variant-numeric:tabular-nums;line-height:1;}
+  #meta{font-size:10px;opacity:.8;letter-spacing:1px;}
+  #meta b{font-variant-numeric:tabular-nums;}
+  #combo{font-size:11px;opacity:.95;color:#ffb020;min-height:13px;}
+  /* Pasek BLACHA siedzi w tej samej kolumnie flex co licznik, wiec nie da sie
+     go nalozyc na licznik ani na przyciski - odstepy liczy uklad, nie ja. */
+  #healthwrap{width:clamp(110px,40vw,200px);margin-top:2px;}
   #healthlabel{font-size:10px;letter-spacing:2px;opacity:.8;margin-bottom:2px;}
   #healthbar{height:9px;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.4);border-radius:3px;overflow:hidden;}
   #healthfill{height:100%;width:100%;background:linear-gradient(90deg,#ff3b3b,#ff8a00,#3fef6a);transition:width .12s linear;}
   #fuelbar{height:5px;margin-top:3px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.4);border-radius:2px;overflow:hidden;}
   #fuelfill{height:100%;width:100%;background:#37c8ff;}
-  #perks{position:absolute;top:52px;right:8px;display:flex;flex-direction:column;gap:4px;align-items:flex-end;}
+  #perks{position:absolute;top:calc(50px + env(safe-area-inset-top));right:calc(8px + env(safe-area-inset-right));
+    display:flex;flex-direction:column;gap:4px;align-items:flex-end;}
   .perkchip{display:flex;align-items:center;gap:5px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:2px 8px 2px 4px;font-size:10px;}
   .perkchip .ic{width:14px;height:14px;border-radius:50%;display:inline-block;}
   .perkbarmini{width:40px;height:4px;background:rgba(255,255,255,.2);border-radius:2px;overflow:hidden;}
   .perkbarmini i{display:block;height:100%;background:#fff;}
-  #combo{position:absolute;left:8px;bottom:8px;font-size:12px;opacity:.9;}
-  #badgeLayer{position:absolute;top:80px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;}
+  #badgeLayer{position:absolute;top:86px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;}
   .badge{display:flex;align-items:center;gap:8px;background:linear-gradient(180deg,#241a08,#120b02);border:2px solid #ffb020;border-radius:8px;padding:6px 14px;box-shadow:0 4px 14px rgba(0,0,0,.5);opacity:0;transform:scale(.4);transition:transform .35s cubic-bezier(.2,1.6,.4,1),opacity .25s;}
   .badge.show{opacity:1;transform:scale(1);}
   .badge canvas{image-rendering:pixelated;width:28px;height:28px;}
   .badge .txt{font-weight:bold;color:#ffdf8a;letter-spacing:2px;font-size:14px;}
-  #passenger{position:absolute;left:8px;top:52px;max-width:52%;font-size:11px;background:rgba(10,10,20,.55);border:1px solid rgba(255,255,255,.2);border-radius:8px 8px 8px 2px;padding:6px 9px;opacity:0;transition:opacity .3s;}
+  /* dymek pasazera nad panelem sterowania, zeby nie zaslanial go kciuk */
+  #passenger{position:absolute;left:50%;transform:translateX(-50%);
+    bottom:calc(122px + env(safe-area-inset-bottom));max-width:min(78vw,420px);text-align:center;
+    font-size:11px;background:rgba(10,10,20,.62);border:1px solid rgba(255,255,255,.22);
+    border-radius:9px;padding:6px 11px;opacity:0;transition:opacity .3s;}
   #passenger.show{opacity:1;}
+  @media (max-height:430px){ #passenger{bottom:calc(96px + env(safe-area-inset-bottom));} }
   .screen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#eee;background:radial-gradient(ellipse at 50% 30%,rgba(40,20,60,.55),rgba(4,4,10,.92));pointer-events:auto;gap:10px;}
   .screen h1{font-size:clamp(34px,9vw,72px);margin:0;letter-spacing:6px;color:#ffd23f;text-shadow:0 0 22px rgba(255,180,40,.7),0 4px 0 #7a3a00;}
   .screen .sub{font-size:13px;opacity:.85;letter-spacing:1px;max-width:520px;line-height:1.7;}
   .screen .big{font-size:26px;color:#ffd23f;letter-spacing:2px;}
   .screen .hint{font-size:12px;opacity:.65;margin-top:14px;animation:blink 1.3s infinite;}
   @keyframes blink{0%,49%{opacity:.75}50%,100%{opacity:.15}}
-  #hidden{display:none!important;}
-  #ctrlbar{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-end;padding:10px;pointer-events:none;}
-  .btn{pointer-events:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#eee;border-radius:10px;padding:9px 13px;font-size:11px;letter-spacing:1px;font-family:inherit;}
-  .btn:active{background:rgba(255,255,255,.32);}
-  #touchZones{position:absolute;inset:0;display:none;}
-  #touchZones.on{display:block;}
-  .tz{position:absolute;top:0;bottom:0;width:50%;}
-  #tzL{left:0;} #tzR{right:0;}
-  #tzGas{position:absolute;top:0;left:0;right:0;height:22%;}
+  /* ---- pasek narzedziowy (gora-prawo), dziala mysza i palcem ---- */
+  #utilbar{position:absolute;top:calc(8px + env(safe-area-inset-top));right:calc(8px + env(safe-area-inset-right));
+    display:flex;gap:6px;pointer-events:none;}
+  .btn{pointer-events:auto;background:rgba(12,12,20,.55);border:1px solid rgba(255,255,255,.32);color:#eee;
+    border-radius:9px;padding:8px 10px;font-size:10px;letter-spacing:1px;font-family:inherit;
+    touch-action:none;-webkit-tap-highlight-color:transparent;cursor:pointer;}
+  .btn:active,.btn.act{background:rgba(255,255,255,.3);}
+  .btn:focus-visible{outline:2px solid #ffd23f;outline-offset:2px;}
+
+  /* ---- sterowanie dotykowe: dwa kciuki, dol ekranu ---- */
+  #touch{position:absolute;left:0;right:0;bottom:0;display:none;justify-content:space-between;align-items:flex-end;
+    padding:0 calc(14px + env(safe-area-inset-left)) calc(16px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-right));
+    pointer-events:none;gap:12px;}
+  body.playing #touch.on{display:flex;}
+  @media (pointer:coarse){ body.playing #touch{display:flex;} }
+  .pad{display:flex;align-items:flex-end;gap:10px;pointer-events:none;}
+  .tbtn{pointer-events:auto;font-family:inherit;color:#f2f2f2;font-weight:bold;letter-spacing:1px;
+    background:rgba(14,14,22,.5);border:2px solid rgba(255,255,255,.38);backdrop-filter:blur(2px);
+    border-radius:50%;width:74px;height:74px;font-size:22px;display:flex;align-items:center;justify-content:center;
+    touch-action:none;-webkit-tap-highlight-color:transparent;user-select:none;
+    transition:background .06s,transform .06s;cursor:pointer;}
+  .tbtn:active,.tbtn.act{background:rgba(255,210,63,.5);border-color:#ffd23f;transform:scale(.94);}
+  .tbtn:focus-visible{outline:2px solid #ffd23f;outline-offset:3px;}
+  .tbtn.gas{width:92px;height:92px;font-size:13px;background:rgba(60,140,70,.42);border-color:rgba(150,255,170,.6);}
+  .tbtn.gas:active,.tbtn.gas.act{background:rgba(120,255,150,.55);border-color:#9dffb4;}
+  .tbtn.mini{width:58px;height:58px;font-size:10px;}
+  .tbtn.drift.act{background:rgba(255,140,40,.55);border-color:#ffb020;}
+  .stack{display:flex;flex-direction:column;gap:10px;align-items:center;pointer-events:none;}
+  /* w poziomie na niskim ekranie zmniejsz przyciski, zeby nie zaslanialy drogi */
+  @media (max-height:430px){
+    .tbtn{width:58px;height:58px;font-size:18px;}
+    .tbtn.gas{width:72px;height:72px;font-size:11px;}
+    .tbtn.mini{width:48px;height:48px;font-size:9px;}
+  }
+  /* Waski ekran: przyciski skracaja sie do wersji "sm", zeby nie wejsc
+     w kolumne licznika. Kazdy przycisk niesie oba warianty napisu. */
+  .btn .sm{display:none;}
+  @media (max-width:760px){
+    .btn .lg{display:none;}
+    .btn .sm{display:inline;}
+    .btn{padding:7px 9px;font-size:10px;letter-spacing:0;}
+    #badgeLayer{top:calc(112px + env(safe-area-inset-top));}
+    #perks{top:calc(108px + env(safe-area-inset-top));}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .tbtn{transition:none;} .badge{transition:opacity .2s;} .screen .hint{animation:none;opacity:.7;}
+  }
 </style>
 </head>
 <body>
 <div id="wrap">
   <canvas id="cv"></canvas>
-  <div id="touchZones"><div class="tz" id="tzL"></div><div class="tz" id="tzR"></div><div id="tzGas"></div></div>
   <div id="hud">
     <div id="topbar">
-      <div>
+      <div id="statsL">
         <div id="score">0</div>
+        <div id="meta"><span id="lvlval">AUTOSTRADA - LVL 1</span> &middot; REKORD <b id="hival">0</b></div>
+        <div id="healthwrap">
+          <div id="healthlabel">BLACHA</div>
+          <div id="healthbar"><div id="healthfill"></div></div>
+          <div id="fuelbar"><div id="fuelfill"></div></div>
+        </div>
         <div id="combo"></div>
       </div>
-      <div id="hiwrap">REKORD<br><b id="hival">0</b><br><span id="lvlval">DZIELNICA 1</span></div>
-    </div>
-    <div id="healthwrap">
-      <div id="healthlabel">BLACHA</div>
-      <div id="healthbar"><div id="healthfill"></div></div>
-      <div id="fuelbar"><div id="fuelfill"></div></div>
     </div>
     <div id="perks"></div>
     <div id="badgeLayer"></div>
     <div id="passenger"></div>
-    <div id="ctrlbar">
-      <button class="btn" id="btnFull">PELNY EKRAN</button>
-      <button class="btn" id="btnDrift">DRIFT</button>
+    <div id="utilbar">
+      <button class="btn" id="btnPause" title="Pauza" aria-label="Pauza"><span class="lg">PAUZA</span><span class="sm">II</span></button>
+      <button class="btn" id="btnMute" title="Dzwiek" aria-label="Dzwiek"><span class="lg">DZWIEK</span><span class="sm">DZW</span></button>
+      <button class="btn" id="btnFull" title="Pelny ekran" aria-label="Pelny ekran"><span class="lg">PELNY EKRAN</span><span class="sm">FULL</span></button>
+    </div>
+
+    <div id="touch">
+      <div class="pad">
+        <button class="tbtn" id="bLeft" aria-label="Skret w lewo">&#9664;</button>
+        <button class="tbtn" id="bRight" aria-label="Skret w prawo">&#9654;</button>
+      </div>
+      <div class="pad">
+        <div class="stack">
+          <button class="tbtn mini" id="bBrake" aria-label="Hamulec">HAM</button>
+          <button class="tbtn mini drift" id="bDrift" aria-label="Drift">DRIFT</button>
+        </div>
+        <button class="tbtn gas" id="bGas" aria-label="Gaz">GAZ</button>
+      </div>
     </div>
   </div>
 
   <div class="screen" id="scrTitle">
     <h1>ROAD 88</h1>
-    <div class="sub">Strzalki/WASD - jazda. Spacja - reczny/drift. Enter/P - pauza. F - pelny ekran. M - wyciszenie.<br>Dotyk: lewa/prawa polowa ekranu skreca, gorny pas gazuje, przycisk DRIFT slizga.</div>
+    <div class="sub">
+      <b>PC:</b> Strzalki/WASD - jazda. Spacja - reczny/drift. Enter/P - pauza. F - pelny ekran. M - wyciszenie.<br>
+      <b>Dotyk:</b> lewy kciuk skreca, prawy trzyma GAZ. HAM hamuje, DRIFT slizga.
+    </div>
     <div class="big">REKORD: <span id="titleHi">0</span></div>
-    <div class="hint">SPACJA / DOTYK ABY WYSTARTOWAC</div>
+    <div class="hint">SPACJA LUB DOTKNIJ EKRANU ABY WYSTARTOWAC</div>
   </div>
 
-  <div class="screen" id="scrPause" id-hidden>
+  <div class="screen" id="scrPause" style="display:none">
     <h1 style="font-size:38px;">PAUZA</h1>
-    <div class="hint">ENTER / P ABY WZNOWIC</div>
+    <div class="hint">ENTER / P LUB DOTKNIJ ABY WZNOWIC</div>
   </div>
 
-  <div class="screen" id="scrOver">
-    <h1 style="font-size:44px;color:#ff5a4a;text-shadow:0 0 22px rgba(255,60,40,.7),0 4px 0 #5a0800;">ROZBITKA</h1>
+  <div class="screen" id="scrOver" style="display:none">
+    <h1 style="font-size:44px;color:#ff5a4a;text-shadow:0 0 22px rgba(255,60,40,.7),0 4px 0 #5a0800;">KRAKSA</h1>
     <div class="big">WYNIK: <span id="overScore">0</span></div>
     <div class="sub" id="overNote"></div>
     <div class="big">REKORD: <span id="overHi">0</span></div>
-    <div class="hint">SPACJA / DOTYK ABY ZAGRAC PONOWNIE</div>
+    <div class="hint">SPACJA LUB DOTKNIJ EKRANU ABY ZAGRAC PONOWNIE</div>
   </div>
 </div>
 <script>
@@ -141,12 +207,18 @@ let W=0,H=0,BW=0,BH=0,PPU=12,GROUND_Y=0,CENTER_X=0;
 function layout(){
   W=innerWidth; H=innerHeight;
   cv.width=W; cv.height=H; cv.style.width=W+'px'; cv.style.height=H+'px';
-  BW=Math.max(220,Math.round(330*Math.min(1,W/900)+ (W<600?0:0) ));
   BW=320;
   BH=Math.round(BW*H/W);
   bcv.width=BW; bcv.height=BH;
   bctx.imageSmoothingEnabled=false; ctx.imageSmoothingEnabled=false;
-  PPU=BH/34; // world units visible vertically ~34
+  /* Skala musi spelnic OBA warunki naraz:
+       - pionowo widac co najmniej VIEW_V jednostek drogi przed soba,
+       - poziomo miesci sie cala jezdnia z poboczem (VIEW_H jednostek).
+     Wczesniej liczylo sie tylko BH/34, wiec na waskim ekranie telefonu
+     (wysoki, pionowy) jezdnia byla SZERSZA niz bufor i auto gracza
+     wyjezdzalo poza krawedz ekranu. */
+  const VIEW_V=34, VIEW_H=25;
+  PPU=Math.min(BH/VIEW_V, BW/VIEW_H);
   GROUND_Y=Math.round(BH*0.74);
   CENTER_X=BW/2;
 }
@@ -169,7 +241,7 @@ function worldToScreen(x,d){
 
 /* ------------------------------- WEJSCIE --------------------------------- */
 const keys={};
-let touchSteer=0, touchGas=false, touchDrift=false;
+let touchGas=false, touchDrift=false;
 addEventListener('keydown',e=>{
   keys[e.code]=true;
   if(e.code==='Space'){ e.preventDefault(); onSpaceDown(); }
@@ -186,29 +258,66 @@ function onSpaceDown(){
 }
 function onSpaceUp(){ player.driftHeld=false; }
 
-const tzL=document.getElementById('tzL'), tzR=document.getElementById('tzR'),
-      tzGas=document.getElementById('tzGas'), touchZones=document.getElementById('touchZones');
-let steerTouches={L:false,R:false};
-function bindTouch(el,downFn,upFn){
-  el.addEventListener('touchstart',e=>{e.preventDefault();downFn();},{passive:false});
-  el.addEventListener('touchend',e=>{e.preventDefault();upFn();},{passive:false});
-  el.addEventListener('touchcancel',e=>{upFn();});
+/* Sterowanie dotykiem trzymamy na Pointer Events, nie na Touch Events:
+   jedna sciezka kodu obsluguje palec, rysik i mysz, wiec te same przyciski
+   dzialaja na telefonie, na tablecie i na PC z ekranem dotykowym.
+   setPointerCapture sprawia, ze puszczenie palca ZAWSZE trafia w ten sam
+   przycisk, nawet jesli kciuk zjechal poza jego obszar - bez tego przycisk
+   potrafil zostac "wcisniety" na zawsze. */
+let steerTouches={L:false,R:false}, touchBrake=false;
+function holdBtn(el,onDown,onUp){
+  const down=e=>{
+    e.preventDefault();
+    if(el.setPointerCapture) try{ el.setPointerCapture(e.pointerId); }catch(_){}
+    el.classList.add('act'); onDown();
+  };
+  const up=e=>{ if(e) e.preventDefault(); el.classList.remove('act'); onUp(); };
+  el.addEventListener('pointerdown',down);
+  el.addEventListener('pointerup',up);
+  el.addEventListener('pointercancel',up);
+  el.addEventListener('lostpointercapture',()=>up());
+  // klawiatura: przyciski ekranowe zostaja dostepne takze dla Taba i spacji
+  el.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); onDown(); } });
+  el.addEventListener('keyup',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); onUp(); } });
+  el.addEventListener('contextmenu',e=>e.preventDefault());
 }
-bindTouch(tzL,()=>{steerTouches.L=true;},()=>{steerTouches.L=false;});
-bindTouch(tzR,()=>{steerTouches.R=true;},()=>{steerTouches.R=false;});
-bindTouch(tzGas,()=>{touchGas=true;},()=>{touchGas=false;});
-document.getElementById('btnDrift').addEventListener('touchstart',e=>{e.preventDefault();touchDrift=true;if(state==='playing')player.driftHeld=true;},{passive:false});
-document.getElementById('btnDrift').addEventListener('touchend',e=>{e.preventDefault();touchDrift=false;player.driftHeld=false;},{passive:false});
+const touchLayer=document.getElementById('touch');
+holdBtn(document.getElementById('bLeft'), ()=>{steerTouches.L=true;}, ()=>{steerTouches.L=false;});
+holdBtn(document.getElementById('bRight'),()=>{steerTouches.R=true;}, ()=>{steerTouches.R=false;});
+holdBtn(document.getElementById('bGas'),  ()=>{touchGas=true;},       ()=>{touchGas=false;});
+holdBtn(document.getElementById('bBrake'),()=>{touchBrake=true;},     ()=>{touchBrake=false;});
+holdBtn(document.getElementById('bDrift'),()=>{touchDrift=true; if(state==='playing') player.driftHeld=true;},
+                                          ()=>{touchDrift=false; player.driftHeld=false;});
+
 document.getElementById('btnFull').addEventListener('click',toggleFullscreen);
-cv.addEventListener('touchstart',e=>{ if(state==='title'||state==='over') startGame(); },{passive:true});
-addEventListener('touchstart',()=>{ if(('ontouchstart' in window)) touchZones.classList.add('on'); },{once:true});
+document.getElementById('btnPause').addEventListener('click',()=>{ if(state==='playing'||state==='paused') togglePause(); });
+const btnMute=document.getElementById('btnMute');
+btnMute.addEventListener('click',()=>toggleMute());
+
+/* Dotkniecie ekranu tytulowego / koncowego startuje gre, dotkniecie ekranu
+   pauzy wznawia. Wczesniej te ekrany lapaly zdarzenie i nic z nim nie robily,
+   wiec na telefonie nie dalo sie w ogole ruszyc z miejsca. */
+function bindScreenTap(el,fn){
+  el.addEventListener('pointerdown',e=>{ e.preventDefault(); fn(); });
+}
+bindScreenTap(document.getElementById('scrTitle'),()=>{ if(state==='title') startGame(); });
+bindScreenTap(document.getElementById('scrOver'), ()=>{ if(state==='over') startGame(); });
+bindScreenTap(document.getElementById('scrPause'),()=>{ if(state==='paused') togglePause(); });
+
+// PC z ekranem dotykowym raportuje "pointer: fine", wiec pokazujemy panel
+// dotykowy dopiero gdy naprawde pojawi sie dotyk.
+addEventListener('pointerdown',e=>{ if(e.pointerType==='touch') touchLayer.classList.add('on'); });
 
 function toggleFullscreen(){
   if(!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(()=>{});
   else document.exitFullscreen?.().catch(()=>{});
 }
 let muted=false;
-function toggleMute(){ muted=!muted; }
+function toggleMute(){
+  muted=!muted;
+  btnMute.querySelector('.lg').textContent = muted?'CISZA':'DZWIEK';
+  btnMute.querySelector('.sm').textContent = muted?'CIS':'DZW';
+}
 
 /* --------------------------------- DZWIEK --------------------------------- */
 let actx=null;
@@ -354,7 +463,9 @@ const player={
   smokeT:0, w:1.55, len:3.4,
 };
 function resetPlayer(){
-  Object.assign(player,{x:0,d:0,speed:0,vx:0,angle:0,roll:0,health:130,fuel:100,
+  // start na prawym pasie, zgodnie z kierunkiem sasiedniego ruchu, a nie na osi
+  const startX=roadHalf(0)*0.45;
+  Object.assign(player,{x:startX,d:0,speed:0,vx:0,angle:0,roll:0,health:130,fuel:100,
     drifting:false,driftHeld:false,driftCharge:0,driftDir:0,air:0,airT:0,spin:0,spinning:false,invT:1.2,
     shieldT:0,turboT:0,magnetT:0,slowmoT:0,multT:0,bumperT:0,smokeT:0});
 }
@@ -365,31 +476,40 @@ let spawnPointer={props:0, traffic:0, peds:0, perks:0, ramps:0, cross:0};
 let camShake=0;
 let timeScale=1;
 
+/* Jedno zrodlo prawdy dla widocznosci ekranow. Wczesniej kazda funkcja
+   ustawiala display osobno, a startowy HTML nie ustawial go wcale - przez co
+   po zaladowaniu strony tytul, PAUZA i ekran konca gry wyswietlaly sie
+   jednoczesnie, jeden na drugim. Teraz stan gry decyduje o wszystkim naraz. */
+const SCREENS={title:'scrTitle',paused:'scrPause',over:'scrOver'};
+function applyState(next){
+  state=next;
+  for(const [st,id] of Object.entries(SCREENS)){
+    document.getElementById(id).style.display = (st===next) ? 'flex' : 'none';
+  }
+  document.body.classList.toggle('playing', next==='playing');
+}
 function startGame(){
-  state='playing';
   gs={ level:1, distance:0, score:0, combo:0, comboT:0, kills:0, killsWindow:0, killWindowT:0,
     destroyed:0, destroyWindow:0, destroyWindowT:0, nextLevelAt:1400 };
   resetPlayer();
   traffic=[]; peds=[]; props=[]; perks=[]; particles=[]; decals=[]; ramps=[]; badgesQ=[];
   spawnPointer={props:0,traffic:0,peds:0,perks:0,ramps:200,cross:600};
-  document.getElementById('scrTitle').style.display='none';
-  document.getElementById('scrOver').style.display='none';
-  document.getElementById('scrPause').style.display='none';
+  prevPD=player.d; prevPX=player.x;
+  applyState('playing');
   clearBadgeDom();
   sfx.ui();
 }
 function togglePause(){
-  if(state==='playing'){ state='paused'; document.getElementById('scrPause').style.display='flex'; }
-  else if(state==='paused'){ state='playing'; document.getElementById('scrPause').style.display='none'; }
+  if(state==='playing') applyState('paused');
+  else if(state==='paused') applyState('playing');
 }
 function gameOver(){
-  state='over';
   saveHi(Math.floor(gs.score));
   document.getElementById('overScore').textContent=Math.floor(gs.score);
   document.getElementById('overHi').textContent=Math.floor(hiScore);
   const notes=['Blacha powiedziala dosc.','Warsztat placze.','Nawet airbag sie zdziwil.','Kasownik biletow tez by sie rozbil.','Ubezpieczyciel juz dzwoni.'];
   document.getElementById('overNote').textContent=choose(notes);
-  document.getElementById('scrOver').style.display='flex';
+  applyState('over');
   sfx.crash();
 }
 
@@ -484,13 +604,16 @@ function spawnTraffic(d){
   const lane=randi(0,n-1);
   const off=laneOffset(d,lane);
   const def=Math.random()<0.08?VEHICLE_TYPES[randi(9,12)]:choose(VEHICLE_TYPES.slice(0,9));
-  const goingDown=off<0; // simple two-direction feel: left-of-center lanes go opposite
+  // Tylko lewy skraj jezdni jedzie z naprzeciwka. Wczesniej oncoming byl KAZDY
+  // pas na lewo od osi, a gracz startowal dokladnie na osi - czyli wjezdzal
+  // czolowo w ruch juz w pierwszej sekundzie i ginal po kilku sekundach.
+  const goingDown=off < -roadHalf(d)*0.42;
   traffic.push({
     x:off, d, lane, len:def.len, w:def.w, type:def.type, col:choose(def.cols),
     speed: goingDown? -rand(14,26): rand(18,32),
     baseSpeed:0, changeT:rand(3,7), stage:0, wreck:false, wreckT:0,
     blink:0, angle:0, siren:def.type==='police'||def.type==='ambulance'||def.type==='firetruck'?rand(0,6):0,
-    dead:false,
+    dead:false, hitCd:0,
   });
   traffic[traffic.length-1].baseSpeed=traffic[traffic.length-1].speed;
 }
@@ -519,7 +642,7 @@ function spawnProp(d,side){
   else if(biomeAt(gs.level).name.includes('CENTRUM')) kind=roll<0.3?'lamp':roll<0.5?'trash':roll<0.65?'hydrant':roll<0.8?'busstop':roll<0.92?'building':'crate';
   else kind=roll<0.4?'post':roll<0.7?'lamp':roll<0.85?'trash':'rock';
   const x=side*(half+rand(1.6,4.2));
-  props.push({x,d,kind,stage:0,angle:0,alive:true,shakeT:0});
+  props.push({x,d,kind,stage:0,angle:0,alive:true,shakeT:0,hitCd:0});
 }
 const PERK_TYPES=['fuel','health','shield','turbo','multi','magnet','bumper','slowmo'];
 const PERK_COLORS={fuel:'#37c8ff',health:'#ff5a5a',shield:'#8fd6ff',turbo:'#ff9d3f',multi:'#ffd23f',magnet:'#c23bc2',bumper:'#8a8a8a',slowmo:'#8fffe0'};
@@ -586,7 +709,7 @@ function updateLevel(){
 function updatePlayer(dt){
   const half=roadHalf(player.d);
   const gasKey= keys['ArrowUp']||keys['KeyW']||touchGas;
-  const brakeKey= keys['ArrowDown']||keys['KeyS'];
+  const brakeKey= keys['ArrowDown']||keys['KeyS']||touchBrake;
   const leftKey= keys['ArrowLeft']||keys['KeyA']||steerTouches.L;
   const rightKey= keys['ArrowRight']||keys['KeyD']||steerTouches.R;
   const maxS=MAXSPEED*(player.turboT>0?1.32:1)*(player.fuel<=0?0.45:1);
@@ -603,7 +726,7 @@ function updatePlayer(dt){
   player.speed=clamp(player.speed,-MAXSPEED*0.35,maxS);
   if(Math.abs(player.speed)<0.06) player.speed=0;
 
-  player.drifting = player.driftHeld && Math.abs(player.speed)>8;
+  player.drifting = (player.driftHeld||touchDrift) && Math.abs(player.speed)>8;
   const grip = player.drifting?0.32:1;
   let steer=0;
   if(leftKey) steer-=1; if(rightKey) steer+=1;
@@ -624,7 +747,7 @@ function updatePlayer(dt){
   player.roll=lerp(player.roll,targetRoll,dt*8);
 
   player.x+=player.vx*dt;
-  const margin=half+3.5;
+  const margin=half+2.5;   // mniej niz polowa VIEW_H, wiec auto zawsze widoczne
   if(player.x<-margin){ player.x=-margin; player.vx*=-0.3; }
   if(player.x>margin){ player.x=margin; player.vx*=-0.3; }
   const offroad=Math.abs(player.x)>half;
@@ -690,26 +813,32 @@ function sweptHit(prevD,prevX,d,x,objD,objX,pad){
 }
 let prevPD=0, prevPX=0;
 function updateCollisions(dt){
-  if(player.air>0 || player.invT>0){ prevPD=player.d; prevPX=player.x; return; }
   const pad=player.w*0.5+0.35;
+  // W powietrzu przelatujemy nad wszystkim, ale nietykalnosc po zderzeniu
+  // blokuje tylko obrazenia - perki i rampy zbieramy dalej normalnie.
+  const canBeHurt = player.air<=0 && player.invT<=0;
 
-  for(const t of traffic){
-    if(t.dead||t.wreck) continue;
-    if(sweptHit(prevPD,prevPX,player.d,player.x,t.d,t.x,pad+t.w*0.5)){
-      handleVehicleHit(t);
+  if(canBeHurt){
+    for(const t of traffic){
+      if(t.dead||t.wreck) continue;
+      if(sweptHit(prevPD,prevPX,player.d,player.x,t.d,t.x,pad+t.w*0.5)){
+        handleVehicleHit(t);
+      }
+    }
+    for(const pr of props){
+      if(!pr.alive) continue;
+      const def=PROP_DEF[pr.kind];
+      if(sweptHit(prevPD,prevPX,player.d,player.x,pr.d,pr.x,pad+def.r)){
+        hitProp(pr);
+      }
     }
   }
-  for(const p of peds){
-    if(p.dead) continue;
-    if(sweptHit(prevPD,prevPX,player.d,player.x,p.d,p.x,pad+0.5)){
-      killPed(p,false);
-    }
-  }
-  for(const pr of props){
-    if(!pr.alive) continue;
-    const def=PROP_DEF[pr.kind];
-    if(sweptHit(prevPD,prevPX,player.d,player.x,pr.d,pr.x,pad+def.r)){
-      hitProp(pr);
+  if(player.air<=0){
+    for(const p of peds){
+      if(p.dead) continue;
+      if(sweptHit(prevPD,prevPX,player.d,player.x,p.d,p.x,pad+0.5)){
+        killPed(p,false);
+      }
     }
   }
   for(const perk of perks){
@@ -720,8 +849,8 @@ function updateCollisions(dt){
     }
   }
   for(const r of ramps){
-    if(r.used) continue;
-    if(Math.abs(r.d-player.d)<1.4 && Math.abs(r.x-player.x)<2.4 && player.air<=0){
+    if(r.used||player.air>0) continue;
+    if(Math.abs(r.d-player.d)<1.4 && Math.abs(r.x-player.x)<2.4){
       r.used=true;
       const centered=Math.abs(r.x-player.x)<0.7;
       player.air=centered?1.1:1.5;
@@ -733,15 +862,25 @@ function updateCollisions(dt){
   }
   prevPD=player.d; prevPX=player.x;
 }
+/* Kolizja to ZDARZENIE, nie stan. Po zderzeniu gracz przez chwile nadal
+   nachodzi na przeszkode, wiec bez tej blokady ta sama przeszkoda zabierala
+   zycie w kazdej klatce - okolo 60 razy na sekunde. Stad wrazenie, ze gra
+   zabija bez powodu po paru sekundach. */
 function handleVehicleHit(t){
+  if(t.hitCd>0) return;
+  t.hitCd=0.55;
   const relSpeed=Math.abs(player.speed-t.speed);
-  const dmg=clamp(relSpeed*1.6,4,55);
+  // 130 HP ma wystarczyc na kilkanascie stluczek, a nie na trzy: przy starym
+  // mnozniku 1.6 i limicie 55 kazde dogonienie auta zabierlo polowe blachy.
+  const dmg=clamp(relSpeed*0.8,3,36);
   if(player.shieldT<=0){
     player.health-=dmg*(player.bumperT>0?0.35:1);
     player.speed*=0.45; player.vx+= (player.x<t.x?-1:1)*relSpeed*0.4;
   } else {
     player.speed*=0.8;
   }
+  player.invT=Math.max(player.invT,0.5); // chwila nietykalnosci, zeby auto
+  // jadace tuz za tym nie dobilo gracza w tej samej sekundzie
   camShake=Math.max(camShake,Math.min(14,dmg*0.35));
   sfx.crash();
   addDecalDebris(t.x,t.d,'#3a3a3a',6);
@@ -770,6 +909,8 @@ function killPed(p,fromAir){
   if(!fromAir) player.speed*= isAnimal?0.55:0.92;
 }
 function hitProp(pr){
+  if(pr.hitCd>0) return;          // patrz komentarz przy handleVehicleHit
+  pr.hitCd=0.4;
   const def=PROP_DEF[pr.kind];
   pr.stage=(pr.stage||0)+1;
   pr.shakeT=0.25;
@@ -826,6 +967,7 @@ function addDecalDebris(x,d,col,n){
 /* ------------------------------ RUCH OBIEKTOW ---------------------------------- */
 function updateTraffic(dt){
   for(const t of traffic){
+    if(t.hitCd>0) t.hitCd-=dt;
     if(t.wreck){ t.wreckT+=dt; continue; }
     const half=roadHalf(t.d);
     t.changeT-=dt;
@@ -863,7 +1005,7 @@ function updatePeds(dt){
   }
 }
 function updateProps(dt){
-  for(const pr of props){ if(pr.shakeT>0) pr.shakeT-=dt; }
+  for(const pr of props){ if(pr.shakeT>0) pr.shakeT-=dt; if(pr.hitCd>0) pr.hitCd-=dt; }
 }
 function updatePerks(dt){ for(const p of perks) p.t+=dt; }
 function updateParticles(dt){
@@ -1157,6 +1299,7 @@ function passengerAmbient(dt){
   if(gs.distance-passDistMark>2500){ passDistMark=gs.distance; passengerSayThrottled('general'); }
   if(ambT<=0){ ambT=rand(14,26); if(Math.abs(player.speed)>MAXSPEED*0.75) passengerSayThrottled('speed'); }
 }
+applyState('title');   // ustawia widocznosc ekranow zgodnie ze stanem startowym
 requestAnimationFrame(frame);
 </script>
 </body>
